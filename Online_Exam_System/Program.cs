@@ -1,4 +1,7 @@
 
+using Microsoft.EntityFrameworkCore;
+using Online_Exam_System.Data;
+
 namespace Online_Exam_System
 {
 	public class Program
@@ -13,6 +16,11 @@ namespace Online_Exam_System
 			// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 			builder.Services.AddEndpointsApiExplorer();
 			builder.Services.AddSwaggerGen();
+			builder.Services.AddDbContext<ExamContext>(Options =>
+			{
+				Options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
+			});
+
 
 			var app = builder.Build();
 
