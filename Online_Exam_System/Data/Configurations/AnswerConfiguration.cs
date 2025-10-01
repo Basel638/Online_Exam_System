@@ -10,8 +10,10 @@ namespace Online_Exam_System.Data.Configurations
         {
             builder.HasOne(a => a.ExamAttempt).WithMany()
                 .HasForeignKey(a => a.AttemptId);
-            builder.HasOne(a=>a.Question).WithMany()
-                .HasForeignKey(a=>a.QuestionId);
+
+            builder.HasOne(a => a.Question).WithMany()
+                .HasForeignKey(a => a.QuestionId)
+                .OnDelete(DeleteBehavior.NoAction);
 
         }
     }

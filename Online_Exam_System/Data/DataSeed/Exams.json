@@ -1,0 +1,57 @@
+ [
+    {
+      "CatigoryId": 1,
+      "ExamTitle": "Java Basics",
+      "Icon": "java_exam_Icon.png",
+      "StartDate": "2024-02-01T00:00:00Z",
+      "EndDate": "2024-12-31T23:59:59Z",
+      "Duration": 60,
+      "NumberOfQuestions": 5,
+      "Status": "ACTIVE",
+      "CreatedAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "CatigoryId": 1,
+      "ExamTitle": "Python Fundamentals",
+      "Icon": "python_exam_Icon.png",
+      "StartDate": "2024-02-01T00:00:00Z",
+      "EndDate": "2024-12-31T23:59:59Z",
+      "Duration": 45,
+      "NumberOfQuestions": 4,
+      "Status": "ACTIVE",
+      "CreatedAt": "2024-01-16T00:00:00Z"
+    },
+    {
+      "CatigoryId": 2,
+      "ExamTitle": "HTML & CSS",
+      "Icon": "html_css_Icon.png",
+      "StartDate": "2024-02-01T00:00:00Z",
+      "EndDate": "2024-06-30T23:59:59Z",
+      "Duration": 30,
+      "NumberOfQuestions": 3,
+      "Status": "ACTIVE",
+      "CreatedAt": "2024-01-17T00:00:00Z"
+    },
+    {
+      "CatigoryId": 3,
+      "ExamTitle": "SQL Basics",
+      "Icon": "sql_Icon.png",
+      "StartDate": "2024-01-01T00:00:00Z",
+      "EndDate": "2024-01-31T23:59:59Z",
+      "Duration": 40,
+      "NumberOfQuestions": 4,
+      "Status": "EXPIRED",
+      "CreatedAt": "2023-12-20T00:00:00Z"
+    },
+    {
+      "CatigoryId": 4,
+      "ExamTitle": "Android Development",
+      "Icon": "android_Icon.png",
+      "StartDate": "2024-03-01T00:00:00Z",
+      "EndDate": "2024-12-31T23:59:59Z",
+      "Duration": 90,
+      "NumberOfQuestions": 6,
+      "Status": "INACTIVE",
+      "CreatedAt": "2024-01-18T00:00:00Z"
+    }
+  ]

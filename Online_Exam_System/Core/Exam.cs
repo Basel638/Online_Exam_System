@@ -12,7 +12,7 @@
         public int Duration { get; set; }
         public int NumberOfQuestions { get; set; }
         public DateTime CreatedAt { get; set; }
-        public Status Status { get; set; }
+        public string Status { get; set; }
 
 
 

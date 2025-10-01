@@ -1,0 +1,50 @@
+ [
+    {
+      "UserName": "admin_user",
+      "UserEmail": "admin@elevateexam.com",
+      "Password": "$2b$10$EXAMPLEHASHEDPassword123456",
+      "FirstName": "System",
+      "LastName": "Administrator",
+      "PhoneNumber": "+1234567890",
+      "PorfileImage": "admin_profile.jpg",
+      "Role": "ADMIN",
+      "RememberMe": false,
+      "CreatedAt": "2024-01-15T08:00:00Z"
+    },
+    {
+      "UserName": "john_doe",
+      "UserEmail": "john.doe@student.com",
+      "Password": "$2b$10$EXAMPLEHASHEDPassword789012",
+      "FirstName": "John",
+      "LastName": "Doe",
+      "PhoneNumber": "+1234567891",
+      "PorfileImage": "john_profile.jpg",
+      "Role": "USER",
+      "RememberMe": true,
+      "CreatedAt": "2024-01-20T10:30:00Z"
+    },
+    {
+      "UserName": "sarah_smith",
+      "UserEmail": "sarah.smith@student.com",
+      "Password": "$2b$10$EXAMPLEHASHEDPassword345678",
+      "FirstName": "Sarah",
+      "LastName": "Smith",
+      "PhoneNumber": "+1234567892",
+      "PorfileImage": "sarah_profile.jpg",
+      "Role": "USER",
+      "RememberMe": false,
+      "CreatedAt": "2024-01-25T14:15:00Z"
+    },
+    {
+      "UserName": "mike_johnson",
+      "UserEmail": "mike.johnson@student.com",
+      "Password": "$2b$10$EXAMPLEHASHEDPassword901234",
+      "FirstName": "Mike",
+      "LastName": "Johnson",
+      "PhoneNumber": "+1234567893",
+      "PorfileImage": "mike_profile.jpg",
+      "Role": "USER",
+      "RememberMe": true,
+      "CreatedAt": "2024-02-01T09:45:00Z"
+    }
+  ]

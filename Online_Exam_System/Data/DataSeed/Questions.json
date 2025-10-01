@@ -1,0 +1,51 @@
+[
+    {
+      "ExamId": 1,
+      "Title": "What is the output of: System.out.println(5 + 3 * 2);",
+      "type": "SINGLE_CHOICE",
+      "content": "Calculate the result of the expression",
+      "CreatedAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "ExamId": 1,
+      "Title": "Which of the following are Java keywords?",
+      "type": "MULTI_CHOICE",
+      "content": "Select all valid Java keywords",
+      "CreatedAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "ExamId": 1,
+      "Title": "What does OOP stand for?",
+      "type": "SINGLE_CHOICE",
+      "content": "Choose the correct expansion",
+      "CreatedAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "ExamId": 1,
+      "Title": "Identify the loop structure in this code",
+      "type": "SINGLE_CHOICE",
+      "content": "Analyze the given code snippet",
+      "CreatedAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "ExamId": 1,
+      "Title": "Which access modifiers are valid in Java?",
+      "type": "MULTI_CHOICE",
+      "content": "Select all valid access modifiers",
+      "CreatedAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "ExamId": 2,
+      "Title": "What is the result of: print(2 ** 3)",
+      "type": "SINGLE_CHOICE",
+      "content": "Python exponentiation operation",
+      "CreatedAt": "2024-01-16T00:00:00Z"
+    },
+    {
+      "ExamId": 3,
+      "Title": "Which HTML tag is used for creating a hyperlink?",
+      "type": "SINGLE_CHOICE",
+      "content": "Basic HTML tags knowledge",
+      "CreatedAt": "2024-01-17T00:00:00Z"
+    }
+  ]

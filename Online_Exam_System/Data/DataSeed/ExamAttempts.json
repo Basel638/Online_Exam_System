@@ -1,0 +1,50 @@
+[
+    {
+      "UserId ": 2,
+      "ExamId": 1,
+      "StartTime": "2024-02-05T10:00:00Z",
+      "EndTime": "2024-02-05T10:45:00Z",
+      "Score": 80,
+      "CorrectAnswers": 4,
+      "TotalQuestions": 5,
+      "IsCompleted": true,
+      "TimeSpent": 45,
+      "IsHighstScore": true
+    },
+    {
+      "UserId ": 2,
+      "ExamId": 1,
+      "StartTime": "2024-02-10T14:30:00Z",
+      "EndTime": "2024-02-10T15:10:00Z",
+      "Score": 100,
+      "CorrectAnswers": 5,
+      "TotalQuestions": 5,
+      "IsCompleted": true,
+      "TimeSpent": 40,
+      "IsHighstScore": true
+    },
+    {
+      "UserId ": 3,
+      "ExamId": 1,
+      "StartTime": "2024-02-08T09:15:00Z",
+      "EndTime": "2024-02-08T09:50:00Z",
+      "Score": 60,
+      "CorrectAnswers": 3,
+      "TotalQuestions": 5,
+      "IsCompleted": true,
+      "TimeSpent": 35,
+      "IsHighstScore": true
+    },
+    {
+      "UserId ": 2,
+      "ExamId": 2,
+      "StartTime": "2024-02-12T11:00:00Z",
+      "EndTime": "2024-02-12T11:30:00Z",
+      "Score": 75,
+      "CorrectAnswers": 3,
+      "TotalQuestions": 4,
+      "IsCompleted": true,
+      "TimeSpent": 30,
+      "IsHighstScore": true
+    }
+  ]
