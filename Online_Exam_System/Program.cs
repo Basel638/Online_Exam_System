@@ -1,12 +1,12 @@
 
 using Microsoft.EntityFrameworkCore;
-using Online_Exam_System.Data;
+using Online_Exam_System.Data.Context;
 
 namespace Online_Exam_System
 {
-	public class Program
+    public class Program
 	{
-		public static void Main(string[] args)
+		public static async Task Main(string[] args)
 		{
 			var builder = WebApplication.CreateBuilder(args);
 
@@ -23,6 +23,30 @@ namespace Online_Exam_System
 
 
 			var app = builder.Build();
+
+			using var scope = app.Services.CreateScope();
+
+			var services = scope.ServiceProvider;
+
+
+			var _dbContext = services.GetRequiredService<ExamContext>();
+
+			var loggerFactory = services.GetRequiredService<ILoggerFactory>();
+
+
+			try
+			{
+				await _dbContext.Database.MigrateAsync();
+				await ExamContextSeed.SeedAsync(_dbContext);
+			}
+
+			catch (Exception ex)
+			{
+				var logger = loggerFactory.CreateLogger<Program>();
+
+				logger.LogError(ex, "There is an error ocurred when applying migrations");
+			}
+
 
 			// Configure the HTTP request pipeline.
 			if (app.Environment.IsDevelopment())

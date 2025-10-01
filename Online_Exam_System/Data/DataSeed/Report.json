@@ -1,0 +1,26 @@
+[
+    {
+      "report_id": 1,
+      "report_date": "2024-02-15",
+      "active_exams": 3,
+      "inactive_exams": 1,
+      "total_users": 4,
+      "total_attempts": 4,
+      "report_data": {
+        "most_active_exams": {
+          "Java Basics": 3,
+          "Python Fundamentals": 1,
+          "HTML & CSS": 0
+        },
+        "most_active_categories": {
+          "Programming Fundamentals": 4,
+          "Web Development": 0,
+          "Database Management": 0
+        },
+        "average_scores": {
+          "Java Basics": 80,
+          "Python Fundamentals": 75
+        }
+      }
+    }
+  ]

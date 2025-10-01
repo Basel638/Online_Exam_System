@@ -14,6 +14,6 @@
         public int TotalQuestions { get; set; }
         public bool IsCompleted { get; set; }
         public int TimeSpent { get; set; }
-        public int IsHighstScore { get; set; }
+        public bool IsHighstScore { get; set; }
     }
 }

@@ -7,7 +7,8 @@
         public long AttemptId { get; set; } //FK
         public Question Question { get; set; }  //NP
         public long QuestionId { get; set; } //FK
-        // public json SeChoice {get; set; }
+       
+        public List<int> SeChoice {get; set; }
         public bool IsCorrect { get; set; }
         public DateTime AnswerTime { get; set; }
     }
